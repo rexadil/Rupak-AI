@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mem_user_memory_1797535630225_wos5k",
+    "userId": "user_unit_test_99",
+    "scope": "USER_MEMORY",
+    "key": "preferred_greeting",
+    "category": "preference",
+    "content": "ব্যবহারকারী সকালে \"শুভ সকাল\" শুনতে পছন্দ করেন।",
+    "contentBn": "ব্যবহারকারী সকালে \"শুভ সকাল\" শুনতে পছন্দ করেন।",
+    "confidence": 0.9,
+    "importance": 4,
+    "source": "user_explicit",
+    "createdAt": 1797535630225,
+    "updatedAt": 1797535630225,
+    "status": "ACTIVE",
+    "pinned": false,
+    "metadata": {
+      "tags": []
+    },
+    "lastUsedAt": 1797535630226
+  },
+  {
+    "id": "mem_project_memory_1797535630227_nmogo",
+    "userId": "user_unit_test_99",
+    "scope": "PROJECT_MEMORY",
+    "key": "react_project",
+    "category": "project",
+    "content": "রূপক প্রজেক্টের ভয়েস ফ্রন্টএন্ড নির্মাণ।",
+    "contentBn": "রূপক প্রজেক্টের ভয়েস ফ্রন্টএন্ড নির্মাণ।",
+    "confidence": 0.9,
+    "importance": 5,
+    "source": "user_explicit",
+    "createdAt": 1797535630227,
+    "updatedAt": 1797535630227,
+    "status": "ACTIVE",
+    "pinned": false,
+    "metadata": {
+      "tags": []
+    }
+  }
+]

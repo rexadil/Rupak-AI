@@ -1,0 +1,6 @@
+{
+  "name": "RUPAK - Bengali AI Voice Companion",
+  "description": "Bengali-first, voice-first AI companion and intelligent advisor created by 𝐑𝐄χ.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

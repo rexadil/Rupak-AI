@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none">
+  <defs>
+    <!-- Chrome Bright Bevel -->
+    <linearGradient id="chromeBevelLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#e2e8f0" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="80%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+
+    <!-- Gunmetal Dark Bevel -->
+    <linearGradient id="gunmetalDarkBevel" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="40%" stop-color="#1e293b" />
+      <stop offset="70%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    <!-- Metallic Brushed Spine -->
+    <linearGradient id="silverSpine" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="30%" stop-color="#cbd5e1" />
+      <stop offset="70%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+
+    <!-- Deep Bangladesh Green Glow -->
+    <radialGradient id="greenReactorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.9" />
+      <stop offset="25%" stop-color="#10b981" stop-opacity="0.8" />
+      <stop offset="60%" stop-color="#006a4e" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#004d38" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Ruby Crimson Laser Diode -->
+    <radialGradient id="rubyLaser" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="30%" stop-color="#ff4d6d" />
+      <stop offset="65%" stop-color="#f42a41" />
+      <stop offset="100%" stop-color="#881337" />
+    </radialGradient>
+
+    <!-- Filter: Soft Volumetric Glow -->
+    <filter id="coreGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Optical Chassis Glass (Squircle) -->
+  <rect x="12" y="8" width="176" height="184" rx="28" fill="#070c12" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="14" y="10" width="172" height="180" rx="26" fill="none" stroke="url(#chromeBevelLight)" stroke-width="0.75" stroke-opacity="0.3" />
+
+  <!-- Outer HUD Calibration Ring -->
+  <circle cx="100" cy="100" r="76" stroke="#334155" stroke-width="1" stroke-dasharray="2 4" opacity="0.6" />
+  <circle cx="100" cy="100" r="68" stroke="#1e293b" stroke-width="1.2" opacity="0.8" />
+  <circle cx="100" cy="100" r="62" stroke="#006a4e" stroke-width="0.75" stroke-dasharray="1 6" opacity="0.65" />
+
+  <!-- Lateral LED Guide Dots (9 o'clock and 3 o'clock) -->
+  <circle cx="24" cy="100" r="2.2" fill="#10b981" filter="url(#coreGlow)" />
+  <circle cx="176" cy="100" r="2.2" fill="#10b981" filter="url(#coreGlow)" />
+
+  <!-- Concentric Reactor Well Ambient Glow -->
+  <circle cx="100" cy="100" r="52" fill="url(#greenReactorGlow)" />
+
+  <!-- =========================================================================
+       THE "R" MONOGRAM ARCHITECTURE
+       ========================================================================= -->
+  <!-- Left Stem: Faceted Blade with Downward Chisel Tip -->
+  <!-- Left shadow facet -->
+  <polygon points="90,48 70,52 64,152 76,146 88,98" fill="url(#gunmetalDarkBevel)" />
+  <!-- Left highlight facet / spine -->
+  <polygon points="90,48 88,98 76,146 84,152 92,100" fill="url(#chromeBevelLight)" />
+  <!-- Bottom Chisel Tip Accent -->
+  <polygon points="64,152 76,146 84,152 74,158" fill="#e2e8f0" />
+
+  <!-- Upper Crescent Loop -->
+  <!-- Outer metallic curved band -->
+  <path d="M 88,48 C 104,44 148,46 154,74 C 158,92 142,104 104,104 L 102,94 C 132,94 144,86 142,74 C 138,56 106,56 90,58 Z" fill="url(#chromeBevelLight)" />
+  <!-- Inner counter curve shadow facet -->
+  <path d="M 92,58 C 108,56 138,58 142,74 C 144,86 132,94 102,94 L 102,102 C 140,102 156,90 152,72 C 146,48 106,46 88,48 Z" fill="url(#gunmetalDarkBevel)" />
+
+  <!-- Lower Sweeping Wing / Blade Leg -->
+  <!-- Upper highlight facet of the blade -->
+  <path d="M 102,100 C 114,102 136,118 156,152 C 146,148 126,134 108,124 Z" fill="url(#chromeBevelLight)" />
+  <!-- Lower shadow facet of the blade -->
+  <path d="M 108,124 C 126,134 146,148 156,152 C 142,154 120,144 98,122 Z" fill="url(#gunmetalDarkBevel)" />
+  <!-- Trailing Scythe Tip -->
+  <polygon points="152,148 158,154 154,152" fill="#ffffff" />
+
+  <!-- =========================================================================
+       CENTRAL VERTICAL AXIS & REACTOR EYE
+       ========================================================================= -->
+  <!-- Top Spearhead Lancet (000° NOR) -->
+  <polygon points="100,16 93,38 100,44 107,38" fill="url(#chromeBevelLight)" stroke="#0f172a" stroke-width="0.5" />
+  <polygon points="100,16 93,38 100,44" fill="#cbd5e1" />
+  <polygon points="100,16 107,38 100,44" fill="#f8fafc" />
+  <!-- Top Ruby Crimson Laser Diode Pip -->
+  <circle cx="100" cy="28" r="3" fill="url(#rubyLaser)" filter="url(#coreGlow)" />
+  <circle cx="99.2" cy="27.2" r="0.8" fill="#ffffff" />
+
+  <!-- Bottom Spearhead Lancet (180° SOU) -->
+  <polygon points="100,184 93,162 100,156 107,162" fill="url(#chromeBevelLight)" stroke="#0f172a" stroke-width="0.5" />
+  <polygon points="100,184 93,162 100,156" fill="#64748b" />
+  <polygon points="100,184 107,162 100,156" fill="#cbd5e1" />
+
+  <!-- Central Vertical Titanium Spine -->
+  <line x1="100" y1="44" x2="100" y2="82" stroke="url(#silverSpine)" stroke-width="2.5" />
+  <line x1="100" y1="118" x2="100" y2="156" stroke="url(#silverSpine)" stroke-width="2.5" />
+
+  <!-- Central Reactor Core Eye (The Singularity Lens) -->
+  <!-- Outer Machined Collet Ring -->
+  <circle cx="100" cy="100" r="18" fill="#0b1219" stroke="#475569" stroke-width="1.5" />
+  <circle cx="100" cy="100" r="14" fill="#04070a" stroke="#00e5ff" stroke-width="1" stroke-opacity="0.8" />
+  <!-- Glowing Turquoise / Cyan Reactor Iris -->
+  <circle cx="100" cy="100" r="9" fill="url(#greenReactorGlow)" filter="url(#coreGlow)" />
+  <!-- High Intensity Core Singularity Pupil -->
+  <circle cx="100" cy="100" r="4.5" fill="#00e5ff" />
+  <circle cx="100" cy="100" r="2" fill="#ffffff" />
+
+  <!-- Glass Specular Reflection Highlight Arch -->
+  <path d="M 32,32 C 60,18 140,18 168,32 C 140,24 60,24 32,32 Z" fill="#ffffff" opacity="0.35" />
+
+  <!-- =========================================================================
+       TYPOGRAPHY MARK (BELOW EMBLEM)
+       ========================================================================= -->
+  <!-- Silver Sans Serif: RUPAK -->
+  <text x="100" y="212" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="14" fill="#e2e8f0" letter-spacing="5">RUPAK</text>
+
+  <!-- Horizontal Separator with Flanking Crimson Diamonds & Bengali "রূপক" -->
+  <line x1="42" y1="225" x2="72" y2="225" stroke="#475569" stroke-width="0.8" />
+  <!-- Left Crimson Diamond -->
+  <polygon points="76,225 78,223 80,225 78,227" fill="#f42a41" />
+  <!-- Bengali Wordmark -->
+  <text x="100" y="228" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="600" font-size="9" fill="#94a3b8" letter-spacing="1">রূপক</text>
+  <!-- Right Crimson Diamond -->
+  <polygon points="120,225 122,223 124,225 122,227" fill="#f42a41" />
+  <line x1="128" y1="225" x2="158" y2="225" stroke="#475569" stroke-width="0.8" />
+</svg>
